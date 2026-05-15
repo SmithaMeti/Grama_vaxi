@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">GramaVaxi</string>
+    <string name="rural_livestock_sub">Rural Livestock Management</string>
+
+    <string name="login_header">LOGIN</string>
+    <string name="login_btn">Login</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="register_link">Don\'t have an account? Register here</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="join_community">Join the GramaVaxi community</string>
+    <string name="registration_header">REGISTRATION</string>
+    <string name="signup_btn">Sign Up</string>
+    <string name="terms_text">By signing up, you agree to our terms</string>
+
+    <string name="dashboard_title">Dashboard</string>
+    <string name="no_data">No animals added yet...</string>
+    <string name="next_camp_card">Next Camp: %s</string>
+
+    <string name="disease_alert_title">Disease Alert</string>
+    <string name="hint_symptoms">Describe symptoms here...</string>
+    <string name="btn_get_advice">Get Advice</string>
+
+    <string name="add_animal_title">Add Animal</string>
+    <string name="animal_details_label">ANIMAL DETAILS</string>
+    <string name="hint_animal_name">Name (e.g., Lucy)</string>
+    <string name="hint_animal_breed">Breed or Type (e.g., Local Cow)</string>
+    <string name="btn_add_animal">Add Animal</string>
+    <string name="success_added">Successfully Added!</string>
+    <string name="success_sub">%s registered successfully.</string>
+    <string name="next_camp">🔔 NEXT CAMP</string>
+    <string name="btn_add_another">Add Another Animal</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_disease">Disease Alert</string>
+    <string name="nav_add">Add Animal</string>
+
+    <string name="logout_status">You have been logged out</string>
+    <string name="logout_thanks">Thank you for using GramaVaxi!</string>
+    <string name="btn_go_to_login">Go to Login</string>
+
+    <string name="notification_title">Grama-Vaxi Alert!</string>
+    <string name="notification_message">Vaccination camp for %s is arriving soon!</string>
+
+
+</resources>

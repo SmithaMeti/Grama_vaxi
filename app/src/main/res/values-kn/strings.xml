@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮ-ವ್ಯಾಕ್ಸಿ</string>
+    <string name="login_header">ಲಾಗಿನ್</string>
+    <string name="login_btn">ಲಾಗಿನ್</string>
+    <string name="hint_username">ಬಳಕೆದಾರರ ಹೆಸರು</string>
+    <string name="hint_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="register_link">ಖಾತೆ ಇಲ್ಲವೇ? ಇಲ್ಲಿ ನೋಂದಾಯಿಸಿ</string>
+    <string name="create_account_title">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="join_community">ಗ್ರಾಮ-ವ್ಯಾಕ್ಸಿ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ</string>
+    <string name="registration_header">ನೋಂದಣಿ</string>
+    <string name="signup_btn">ಸೈನ್ ಅಪ್</string>
+    <string name="terms_text">ಸೈನ್ ಅಪ್ ಮಾಡುವ ಮೂಲಕ, ನೀವು ನಮ್ಮ ನಿಯಮಗಳಿಗೆ ಒಪ್ಪುತ್ತೀರಿ</string>
+    <string name="rural_livestock_sub">ಗ್ರಾಮೀಣ ಜಾನುವಾರು ನಿರ್ವಹಣೆ</string>
+
+    <string name="dashboard_title">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="no_animals">ಇನ್ನೂ ಯಾವುದೇ ಪ್ರಾಣಿಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ...</string>
+    <string name="next_camp_card">ಮುಂದಿನ ಕ್ಯಾಂಪ್: %s</string>
+
+    <string name="disease_alert_title">ರೋಗದ ಮುನ್ಸೂಚನೆ</string>
+    <string name="hint_symptoms">ರೋಗಲಕ್ಷಣಗಳನ್ನು ಇಲ್ಲಿ ವಿವರಿಸಿ...</string>
+    <string name="btn_get_advice">ಸಲಹೆ ಪಡೆಯಿರಿ</string>
+
+    <string name="nav_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="nav_disease">ರೋಗದ ಮಾಹಿತಿ</string>
+    <string name="nav_add">ಸೇರಿಸಿ</string>
+
+    <string name="no_data">ಇನ್ನೂ ಯಾವುದೇ ಪ್ರಾಣಿಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ...</string>
+
+    <string name="add_animal_title">ಪ್ರಾಣಿಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="animal_details_label">ಪ್ರಾಣಿಯ ವಿವರಗಳು</string>
+    <string name="hint_animal_name">ಹೆಸರು (ಉದಾ: ಲೂಸಿ)</string>
+    <string name="hint_animal_breed">ತಳಿ ಅಥವಾ ವಿಧ (ಉದಾ: ಸ್ಥಳೀಯ ಹಸು)</string>
+    <string name="btn_add_animal">ಪ್ರಾಣಿಯನ್ನು ಸೇರಿಸಿ</string>
+
+    <string name="logout_status">ನೀವು ಲಾಗ್ ಔಟ್ ಆಗಿದ್ದೀರಿ</string>
+    <string name="logout_thanks">ಗ್ರಾಮ-ವ್ಯಾಕ್ಸಿ ಬಳಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!</string>
+    <string name="btn_go_to_login">ಲಾಗಿನ್‌ಗೆ ಹೋಗಿ</string>
+
+    <string name="success_added">ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ!</string>
+    <string name="btn_add_another">ಇನ್ನೊಂದು ಪ್ರಾಣಿಯನ್ನು ಸೇರಿಸಿ</string>
+
+    <string name="success_sub">%s ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ.</string>
+
+    <string name="notification_title">ಗ್ರಾಮ-ವ್ಯಾಕ್ಸಿ ಅಲರ್ಟ್!</string>
+    <string name="notification_message">%s ಲಸಿಕಾ ಶಿಬಿರವು ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ!</string>
+</resources>
